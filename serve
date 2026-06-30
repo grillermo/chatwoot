@@ -1,0 +1,11 @@
+# Update dependencies
+bundle
+pnpm i
+
+# Recompile the assets
+rake assets:precompile RAILS_ENV=production
+
+# Migrate the database schema
+RAILS_ENV=production bundle exec rake db:migrate
+
+
